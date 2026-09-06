@@ -15,6 +15,7 @@ from pytorch_tabnet.tab_model import TabNetRegressor
 import torch
 import joblib  
 import os
+import random
 
 # --- Configuration ---
 DATA_PATH = "./csv_files/dat-merged.csv"
