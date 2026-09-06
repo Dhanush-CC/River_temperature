@@ -13,7 +13,7 @@ import os
 import time 
 import requests 
 import plotly.graph_objects as go
-
+import seaborn as sns
 # --- Configuration ---
 MODEL_SAVE_DIR = "saved_models" # Directory where models and scaler are saved
 
