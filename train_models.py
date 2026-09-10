@@ -15,7 +15,7 @@ from pytorch_tabnet.tab_model import TabNetRegressor
 import torch
 import joblib  
 import os
-
+import seaborn as sns
 # --- Configuration ---
 DATA_PATH = "./csv_files/dat-merged.csv"
 MODEL_SAVE_DIR = "saved_models" # Directory to save models and scaler
